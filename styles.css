@@ -1,0 +1,121 @@
+:root{
+    --forrest-green :#228B22;
+    --deep-brown:#5C4033;
+    --gold-accent:#DAA520;
+    --cream-white:#F5F5DC;
+}
+body{
+    background-color: var(--cream-white);
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    margin: 0;
+    padding: 0;
+}
+*{
+    box-sizing: border-box;
+}
+.container{
+    width: 95%;
+    margin: 0 auto ;
+    
+}
+header{
+    background-color: var(--forrest-green);
+}
+footer{
+    background-color: var(--deep-brown);
+}
+section{
+    flex: 1;
+    padding: 1em 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+header,footer{
+    padding: 1em;
+}
+a{
+    color: var(--cream-white);
+    text-decoration: none;
+}
+.hero a, button {
+    font-size: 2em;
+    background-color: var(--gold-accent);
+    color: var(--cream-white);
+    padding: .5em ;
+    border: none;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    font-weight: bold;
+    display: block;
+    margin: 1.5em auto;
+    text-align: center;
+    cursor: pointer;
+}
+h1,h2,h3{
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+}
+h1{
+    font-size: 2.8em;
+}
+h2{
+    font-size: 2.4em;
+}
+h3{
+    font-size: 2em;
+}
+
+p{
+    line-height: 1.6;
+    font-size: 1.5em;
+    
+}
+nav ul, footer{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+nav a, footer a{
+    font-weight: bold;
+    font-size: 1.5em;
+}
+.contact {
+    color: black;
+    font-weight: bold;
+    font-size: 2em;
+}
+.contact a{
+    color: black;
+}
+.instructor img{
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    object-fit: cover ;
+}
+.private h2 , .classes h2{
+    text-align: center;
+}
+.hero p{
+    font-weight: bold;
+    font-size: 2em;
+}
+@media(max-width:900px){
+    nav ul{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
+
