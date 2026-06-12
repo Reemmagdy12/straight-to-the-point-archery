@@ -7,7 +7,7 @@
     Real-time Updates: Features live data rendering without needing page refreshes.
   # Instructions for viewing the site:
     Option 1: View the Live Demo (Easiest):
-    Click the live link:
+    Click the live link:https://reemmagdy12.github.io/straight-to-the-point-archery/index.html
     Open the link in any modern web browser like Chrome, Safari, or Firefox.
     Option 2: Run the Website Locally (For Developers):
     Clone the repository
