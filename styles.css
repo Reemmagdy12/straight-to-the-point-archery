@@ -1,9 +1,11 @@
+/* Making a refrence for the basic colors in the root */
 :root{
     --forrest-green :#228B22;
     --deep-brown:#5C4033;
     --gold-accent:#DAA520;
     --cream-white:#F5F5DC;
 }
+/* Laying the elements of the page as column flex */
 body{
     background-color: var(--cream-white);
     font-family: "Open Sans", sans-serif;
@@ -13,34 +15,51 @@ body{
     margin: 0;
     padding: 0;
 }
+/* Adjusting box sizing */
 *{
     box-sizing: border-box;
 }
+/* centering the content in the body with balanced margins */
 .container{
     width: 95%;
     margin: 0 auto ;
     
 }
+/* header and footer background colors- and images */
 header{
     background-color: var(--forrest-green);
 }
 footer{
     background-color: var(--deep-brown);
+    background-image: url(../images/footerImage.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
+/* making the min content expand in the body and making it also a flex box */
 section{
     flex: 1;
     padding: 1em 0;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    animation: fadeIn 1s ease-out;
+    -webkit-animation: fadeIn 1s ease-out;
 }
 header,footer{
     padding: 1em;
+    min-height: 150px;
 }
 a{
     color: var(--cream-white);
     text-decoration: none;
+    transition: color .5s ease-out;
+    -webkit-transition: color .5s ease-out;
+    -moz-transition: color .5s ease-out;
+    -ms-transition: color .5s ease-out;
+    -o-transition: color .5s ease-out;
 }
+/* Styling buttons and the anchor of the home page  */
 .hero a, button {
     font-size: 2em;
     background-color: var(--gold-accent);
@@ -57,7 +76,18 @@ a{
     margin: 1.5em auto;
     text-align: center;
     cursor: pointer;
+    transition: background-color 1s ease-out;
+    all-webkit-transition:;
+    -moz-transition: background-color 1s ease-out;
+    -ms-transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
 }
+/*Making the buttons interactive when hovering  */
+button:hover, .hero a:hover{
+    background-color: var(--forrest-green);
+}
+/* Applying font family for the headers */
 h1,h2,h3{
     font-family: "Montserrat", sans-serif;
     font-weight: bold;
@@ -77,6 +107,7 @@ p{
     font-size: 1.5em;
     
 }
+/* Making the navigation menu and the footer as flex box */
 nav ul, footer{
     list-style-type: none;
     display: flex;
@@ -86,7 +117,13 @@ nav ul, footer{
 nav a, footer a{
     font-weight: bold;
     font-size: 1.5em;
+
 }
+/* Making the navigation links interactive when hovering */
+nav a:hover, footer a:hover{
+    color:var(--gold-accent)
+}
+/* Styling the contact page */
 .contact {
     color: black;
     font-weight: bold;
@@ -95,13 +132,34 @@ nav a, footer a{
 .contact a{
     color: black;
 }
+/* Styling font awesome icons */
+i{
+    margin:30px;
+}
+/* Making images responsive */
+img{
+    max-width: 100%;
+    height: auto;
+}
 .instructor img{
     border-radius: 50%;
     -webkit-border-radius: 50%;
     -moz-border-radius: 50%;
     -ms-border-radius: 50%;
     -o-border-radius: 50%;
-    object-fit: cover ;
+}
+/* Making images of the instuctors responsive */
+.instructor img:hover{
+    transform: scale(1.3);
+    -webkit-transform: scale(1.3);
+    -moz-transform: scale(1.3);
+    -ms-transform: scale(1.3);
+    -o-transform: scale(1.3);
+    transition: transform .3s ease;
+    -webkit-transition: transform .3s ease;
+    -moz-transition: transform .3s ease;
+    -ms-transition: transform .3s ease;
+    -o-transition: transform .3s ease;
 }
 .private h2 , .classes h2{
     text-align: center;
@@ -110,12 +168,37 @@ nav a, footer a{
     font-weight: bold;
     font-size: 2em;
 }
+/* Making fade in animation for the main content */
+@keyframes fadeIn  {
+    from {
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+/* Creating skip link to enhance accessibility  */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  background-color: var(--gold-accent);
+  color: var(--cream-white);
+  padding: 10px 20px;
+  z-index: 100;
+  transition: top 0.2s ease;
+}
+.skip-link:focus{
+    top:0;
+}
+/* Making the navigation links appear in a vertical order for small screens */
 @media(max-width:900px){
     nav ul{
         flex-direction: column;
         align-items: flex-start;
     }
 }
+
 
 
 
